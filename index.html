@@ -2485,7 +2485,7 @@ function searchToolCode(itemId) {
 
     // ── STEP 3: ลอง action ที่น่าจะมีใน GAS ─────────────
     // ลองทุก action name ที่เป็นไปได้
-    const actions = ['getToolGroupItems','getStandardItems','getAllToolGroupItems','getToolItems','getKitItems'];
+    const actions = ['getToolGroups']; // ค้นจากเครื่องมือทั้งหมด (ไม่จำกัดเฉพาะชุดที่กำหนดให้ผู้ใช้)
     let tried = 0;
     function tryNext() {
       if (tried >= actions.length) { resetBtn(); showNotFound(code, resultEl); return; }
@@ -2505,7 +2505,7 @@ function searchToolCode(itemId) {
 
   }, () => {
     // getMyStandardKitStatus ล้มเหลว → ลอง actions ตรงเลย
-    const actions = ['getToolGroupItems','getStandardItems','getAllToolGroupItems','getToolItems','getKitItems'];
+    const actions = ['getToolGroups']; // ค้นจากเครื่องมือทั้งหมด (ไม่จำกัดเฉพาะชุดที่กำหนดให้ผู้ใช้)
     let tried = 0;
     function tryNext() {
       if (tried >= actions.length) { resetBtn(); showNotFound(code, resultEl); return; }
